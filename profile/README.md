@@ -30,6 +30,7 @@ $ npx @omagents/omagents-pi
 | --- | --- |
 | [`omagents`](https://github.com/omagents/omagents) | Multi-host toolkit, shared Core, and the OpenCode, Codex, DSH, and Pi packages |
 | [`omagents.github.io`](https://github.com/omagents/omagents.github.io) | Documentation and public site at [omagents.github.io](https://omagents.github.io) in English, Simplified Chinese, Japanese, Korean, and Turkish |
+| [`steward`](https://github.com/omagents/steward) | Self-hosted multi-repository maintenance agent for GitHub, Gitea, and GitLab with sandboxed Pi workers, draft change requests, and fail-closed publication |
 | [`.github`](https://github.com/omagents/.github) | Organization profile, brand assets, and repository social previews |
 
 ## License

@@ -31,6 +31,7 @@ omagents@github:~$ _
 | --- | --- | --- |
 | [`omagents/omagents`](https://github.com/omagents/omagents) | Multi-host toolkit and shared Core package: OpenCode, Codex, DeepSeek Harness, and Pi integrations; 31 skills, MCP catalog and Search Proxy, durable Job Board, Deep Research, shared LSP, and Python tooling | JavaScript / TypeScript (ESM) |
 | [`omagents/omagents.github.io`](https://github.com/omagents/omagents.github.io) | User-facing documentation and public website at [omagents.github.io](https://omagents.github.io), with complete English, Simplified Chinese, Japanese, Korean, and Turkish documentation sets | Zola, SCSS, Markdown |
+| [`omagents/steward`](https://github.com/omagents/steward) | Self-hosted multi-repository maintenance agent for GitHub, Gitea, and GitLab with sandboxed Pi workers, draft change requests, and fail-closed publication | Python / Podman |
 | [`omagents/.github`](https://github.com/omagents/.github) | Organization profile, brand assets, and repository social-preview cards | Markdown, SVG, PNG |
 
 ## Install
