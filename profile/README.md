@@ -29,7 +29,7 @@ $ npx @omagents/omagents-pi
 | Repository | What it does |
 | --- | --- |
 | [`omagents`](https://github.com/omagents/omagents) | Multi-host toolkit, shared Core, and the OpenCode, Codex, DSH, and Pi packages |
-| [`website`](https://github.com/omagents/omagents.github.io) | Documentation and public site at [omagents.github.io](https://omagents.github.io) in English, Simplified Chinese, Japanese, Korean, and Turkish |
+| [`omagents.github.io`](https://github.com/omagents/omagents.github.io) | Documentation and public site at [omagents.github.io](https://omagents.github.io) in English, Simplified Chinese, Japanese, Korean, and Turkish |
 | [`.github`](https://github.com/omagents/.github) | Organization profile, brand assets, and repository social previews |
 
 ## License
